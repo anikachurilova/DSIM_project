@@ -1,0 +1,33 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Dataset and raw images
+data/raw/
+datasets/
+*.zip
+
+# Model checkpoints
+models/*.pth
+models/*.pt
+models/*.ckpt
+
+# Temporary files
+*.tmp
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Colab temporary outputs
+/content/
+
+# Sensitive credentials
+.env

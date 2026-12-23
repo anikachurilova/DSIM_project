@@ -1,0 +1,40 @@
+{
+    "Project": "Breast Ultrasound Image Classification",
+    "Dataset": "BUS-BRA",
+    "Split_Method": "Patient-wise Train/Validation/Test Split",
+    "Random_Seed": 42,
+    "Dataset_Split": {
+        "Train": 1311,
+        "Validation": 273,
+        "Test": 291
+    },
+    "Image_Preprocessing": {
+        "Image_Size": "224x224",
+        "Channels": 3,
+        "Normalization": "ImageNet Mean and Standard Deviation"
+    },
+    "Training_Configuration": {
+        "Batch_Size": 32,
+        "Epochs": 10,
+        "Optimizer": "Adam",
+        "Learning_Rate": 0.0001,
+        "Loss_Function": "CrossEntropyLoss",
+        "Device": "CPU"
+    },
+    "Binary_Classification_Models": [
+        "Baseline CNN",
+        "ResNet18",
+        "ResNet50",
+        "EfficientNet-B0"
+    ],
+    "Multiclass_Classification": {
+        "Task": "BI-RADS Classification",
+        "Classes": [
+            2,
+            3,
+            4,
+            5
+        ],
+        "Model": "Baseline CNN"
+    }
+}

@@ -1,0 +1,13 @@
+Reproducibility Item,Completed
+Random Seed Set,True
+Deterministic Settings Configured,True
+Software Versions Recorded,True
+Project Configuration Saved,True
+Patient-wise Data Split,True
+Image Preprocessing Documented,True
+Model Architectures Documented,True
+Hyperparameters Documented,True
+Experiment Metadata Logged,True
+Trained Model Checkpoints Backed Up,False
+Prediction Results Backed Up,False
+Dataset Access Instructions Documented,False

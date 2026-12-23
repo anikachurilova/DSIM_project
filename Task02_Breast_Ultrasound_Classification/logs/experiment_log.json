@@ -1,0 +1,23 @@
+{
+    "Project": "BUS-BRA Breast Ultrasound Classification",
+    "Experiment_Date": "2026-12-23 20:18:14",
+    "Seed": 42,
+    "Device": "CPU",
+    "Models_Compared": [
+        "Baseline CNN",
+        "ResNet18",
+        "ResNet50",
+        "EfficientNet-B0"
+    ],
+    "Binary_Task": "Benign vs Malignant",
+    "Multiclass_Task": "BI-RADS 2, 3, 4, 5",
+    "Evaluation_Metrics": [
+        "Accuracy",
+        "Precision",
+        "Recall",
+        "F1-Score",
+        "Macro F1",
+        "Confusion Matrix"
+    ],
+    "Status": "Experiment Logging Initialized"
+}
